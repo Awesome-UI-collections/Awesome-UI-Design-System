@@ -24,7 +24,8 @@ components/
       <component-name>.tsx     # source as published upstream
       README.md                # what it is, dependencies, usage, source link
       LICENSE                  # the upstream licence text, unchanged
-COMPONENTS.md                  # index of every component
+COMPONENTS.md                  # index of every component (generated)
+scripts/build-index.mjs        # rebuilds COMPONENTS.md
 CONTRIBUTING.md                # how to add a component
 ```
 
@@ -36,7 +37,7 @@ The repo's own files are MIT (see [`LICENSE`](LICENSE)). Each component stays un
 
 ## Contributing
 
-Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: one component per pull request, use the folder layout above, include the upstream licence, and add a row to `COMPONENTS.md`.
+Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: one component per pull request, use the folder layout above, include the upstream licence, and fill in the README front matter. The maintainer rebuilds the index after merge.
 
 ## Sources so far
 
