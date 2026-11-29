@@ -12,9 +12,9 @@ Thanks for helping build this collection. One component per pull request.
 1. Branch from `main`: `add/<category>-<name>`, for example `add/inputs-button`.
 2. Create `components/<category>/<name>/` with:
    - the source file(s), unchanged apart from path fixes you list in the README;
-   - `README.md` with: description, source URL (pinned to the commit), licence, dependencies, usage;
+   - `README.md` starting with front matter (`source_name`, `source`, `license`), then description, dependencies and usage;
    - `LICENSE`, a copy of the upstream licence text.
-3. Add one row to `COMPONENTS.md`, in alphabetical order.
+3. Do not edit `COMPONENTS.md`. Run `node scripts/build-index.mjs` to preview it; the maintainer rebuilds it after merging.
 4. Commit with `feat(<name>): add <source> <name>`.
 5. Open the pull request and complete the checklist.
 
