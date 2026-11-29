@@ -22,3 +22,5 @@ Thanks for helping build this collection. One component per pull request.
 
 - Folders and files: `kebab-case`.
 - Categories: `inputs`, `data-display`, `feedback`, `navigation`, `overlays`, `layout`. Propose a new one in the pull request if none fit.
+
+By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).

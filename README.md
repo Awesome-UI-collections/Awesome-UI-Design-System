@@ -44,3 +44,8 @@ Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: one component per pull requ
 | Source | Licence | Link |
 | --- | --- | --- |
 | shadcn/ui | MIT | https://github.com/shadcn-ui/ui |
+
+## Security and conduct
+
+- Report vulnerabilities privately: see [SECURITY.md](SECURITY.md).
+- Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
