@@ -1,53 +1,45 @@
 # Awesome UI Design System
 
-A curated list of design systems, component libraries, tokens, tools and learning resources for building consistent user interfaces.
+A growing collection of open-source UI components, design tokens and design-system resources, gathered in one place with a consistent folder layout. Every component keeps its original licence and a link back to where it came from.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contributing)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-## Contents
+## What this repo is
 
-- [Design systems](#design-systems)
-- [Component libraries](#component-libraries)
-- [Design tokens](#design-tokens)
-- [Tools](#tools)
-- [Accessibility](#accessibility)
-- [Articles and books](#articles-and-books)
-- [Contributing](#contributing)
+Good UI components are spread across many libraries, each with its own layout and docs. This repo collects them so you can browse, compare and copy what you need.
 
-## Design systems
+- **One component per folder**, with the source file, a short README and the upstream licence.
+- **One component per pull request**, so history stays reviewable and credit is clear.
+- **Attribution first.** Nothing is added without its source URL, pinned commit and licence.
 
-Public design systems worth studying. Add entries as `- [Name](url) - One-line description.`
+See [`COMPONENTS.md`](COMPONENTS.md) for the full index.
 
-## Component libraries
+## Layout
 
-Reusable UI components for the web and mobile.
+```
+components/
+  <category>/
+    <component-name>/
+      <component-name>.tsx     # source as published upstream
+      README.md                # what it is, dependencies, usage, source link
+      LICENSE                  # the upstream licence text, unchanged
+COMPONENTS.md                  # index of every component
+CONTRIBUTING.md                # how to add a component
+```
 
-## Design tokens
+Categories: `inputs`, `data-display`, `feedback`, `navigation`, `overlays`, `layout`.
 
-Specs, converters and tooling for colors, spacing, type and motion tokens.
+## Licensing
 
-## Tools
-
-Documentation, prototyping, visual testing and linting for design systems.
-
-## Accessibility
-
-Guidelines, checkers and patterns for accessible components.
-
-## Articles and books
-
-Guides on building, scaling and governing a design system.
+The repo's own files are MIT (see [`LICENSE`](LICENSE)). Each component stays under the licence of its original authors, which is included in its folder. Only permissive licences (MIT, Apache-2.0, BSD, ISC) are accepted. Check a component's folder before reusing it.
 
 ## Contributing
 
-Pull requests are welcome.
+Read [`CONTRIBUTING.md`](CONTRIBUTING.md). In short: one component per pull request, use the folder layout above, include the upstream licence, and add a row to `COMPONENTS.md`.
 
-1. Add one link per pull request, in the right section, in alphabetical order.
-2. Use the format `- [Name](url) - Short description.` and end with a period.
-3. Only add projects that are maintained and publicly accessible.
-4. Do not add duplicates. Search the list first.
+## Sources so far
 
-## License
-
-Released under the [MIT License](LICENSE).
+| Source | Licence | Link |
+| --- | --- | --- |
+| shadcn/ui | MIT | https://github.com/shadcn-ui/ui |
